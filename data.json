@@ -167,6 +167,22 @@
       "desc": "노부영",
       "createdAt": "2026-11-29T10:27:36.660Z",
       "updatedAt": "2026-11-29T10:27:36.660Z"
+    },
+    {
+      "id": "08djarem",
+      "child": "ju-yul",
+      "date": "2026-11-29",
+      "n": 2,
+      "file": "drawings/ju-yul/2026/11/2026-11-29_02.jpg",
+      "thumb": "thumbs/ju-yul/2026/11/2026-11-29_02.jpg",
+      "sha": "2f3def5330c91e38c0e37d57f7dd45a0aeedfb47",
+      "thumbSha": "92c94c18a3b6192bb25cf020de5116d83b7cac94",
+      "w": 2000,
+      "h": 1399,
+      "title": "꽃과 하트와 리본과 다이아몬드",
+      "desc": "예쁜 그림",
+      "createdAt": "2026-11-29T10:28:42.271Z",
+      "updatedAt": "2026-11-29T10:28:42.271Z"
     }
   ]
 }
