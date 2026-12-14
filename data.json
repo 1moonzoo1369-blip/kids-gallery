@@ -231,6 +231,22 @@
       "desc": "",
       "createdAt": "2026-12-14T06:15:52.077Z",
       "updatedAt": "2026-12-14T06:15:52.077Z"
+    },
+    {
+      "id": "dw7wunm5",
+      "child": "ju-yul",
+      "date": "2026-12-12",
+      "n": 1,
+      "file": "drawings/ju-yul/2026/12/2026-12-12_01.jpg",
+      "thumb": "thumbs/ju-yul/2026/12/2026-12-12_01.jpg",
+      "sha": "2ba212f0c8a744c4c02e528295dbe2bf3c2ed780",
+      "thumbSha": "1a3049c20f09e3adba34f6a6d61280042f34c009",
+      "w": 2000,
+      "h": 1500,
+      "title": "태양계행성과 예쁜 태양",
+      "desc": "",
+      "createdAt": "2026-12-14T06:16:53.649Z",
+      "updatedAt": "2026-12-14T06:16:53.649Z"
     }
   ]
 }
