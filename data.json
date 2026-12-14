@@ -199,6 +199,22 @@
       "desc": "정우는 아주 귀염둥이에요",
       "createdAt": "2026-11-29T10:29:56.093Z",
       "updatedAt": "2026-11-29T10:29:56.093Z"
+    },
+    {
+      "id": "ezr5oet5",
+      "child": "jung-woo",
+      "date": "2026-12-13",
+      "n": 1,
+      "file": "drawings/jung-woo/2026/12/2026-12-13_01.jpg",
+      "thumb": "thumbs/jung-woo/2026/12/2026-12-13_01.jpg",
+      "sha": "44acdb2e11dd3d17e3655ddd5eee34edbfa5b236",
+      "thumbSha": "61192f5ce2ab6140471e3c1006db262821cfae9c",
+      "w": 1488,
+      "h": 2000,
+      "title": "태양계",
+      "desc": "",
+      "createdAt": "2026-12-14T06:14:50.432Z",
+      "updatedAt": "2026-12-14T06:14:50.432Z"
     }
   ]
 }
