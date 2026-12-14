@@ -215,6 +215,22 @@
       "desc": "",
       "createdAt": "2026-12-14T06:14:50.432Z",
       "updatedAt": "2026-12-14T06:14:50.432Z"
+    },
+    {
+      "id": "jm0e1pis",
+      "child": "ju-yul",
+      "date": "2026-12-14",
+      "n": 1,
+      "file": "drawings/ju-yul/2026/12/2026-12-14_01.jpg",
+      "thumb": "thumbs/ju-yul/2026/12/2026-12-14_01.jpg",
+      "sha": "7442085c14338f6a727137b3936dcfead5723426",
+      "thumbSha": "7881c87aba192c4a509cc7bbbb01d6840e14a439",
+      "w": 1500,
+      "h": 2000,
+      "title": "산책하는 사람과 그림자",
+      "desc": "",
+      "createdAt": "2026-12-14T06:15:52.077Z",
+      "updatedAt": "2026-12-14T06:15:52.077Z"
     }
   ]
 }
